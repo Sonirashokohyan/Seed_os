@@ -1,0 +1,72 @@
+ :root {
+   --color-background: #F1F1F1;
+   --color-dark: #37474F;
+   --color-primary: #09BD3C;
+   --color-primary-transparent: #09bd3c49;
+   --color-secondary: #90A4AE;
+   --color-third: #D9D9D9;
+   --color-error: #E64A19;
+   --color-info: #1565C0;
+   --color-dark-transparent: rgba(55, 71, 79, 0.15);
+   --color-black: #000;
+   --color-orange: rgb(255, 170, 0);
+   --color-light-blue: rgb(0, 145, 255);
+   --color-light-gray: rgb(104, 96, 115);
+ }
+
+ /* Global styles for scrollbars */
+ ::-webkit-scrollbar {
+   width: 8px;
+   /* Width of the scrollbar */
+ }
+
+ ::-webkit-scrollbar-track {
+   background: #f0f0f0;
+   /* Background of the track */
+   border-radius: 4px;
+ }
+
+ ::-webkit-scrollbar-thumb {
+   background: #888;
+   /* Scrollbar color */
+   border-radius: 4px;
+ }
+
+ ::-webkit-scrollbar-thumb:hover {
+   background: #555;
+   /* Darker color on hover */
+ }
+
+ /* For specific containers */
+ .my-scroll-container {
+   overflow-y: scroll;
+   max-height: 300px;
+   scrollbar-width: thin;
+   /* For Firefox */
+   scrollbar-color: #888 #f0f0f0;
+ }
+
+ * {
+   padding: 0;
+   margin: 0;
+   box-sizing: border-box;
+
+   /* font-family: roboto; */
+   /* font-family: Roboto, sans-serif; */
+
+ }
+
+
+ :root {
+   --blue_color: rgb(67, 138, 238);
+ }
+
+ .error {
+   color: red;
+   font-size: 0.9rem;
+   margin-top: 5px;
+ }
+
+ body {
+   background-color: var(--color-background);
+ }
